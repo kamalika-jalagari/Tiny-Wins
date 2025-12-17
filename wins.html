@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Wins</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadWins()">
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="add.html">Add Win</a>
+    <a href="wins.html">My Wins</a>
+    <a href="reflect.html">Reflect</a>
+    <a href="breathe.html">Breathe</a>
+    <button onclick="toggleMode()" class="mode-btn">🌙</button>
+</nav>
+
+<div class="box">
+    <h2>✨ My Tiny Wins</h2>
+    <h3 id="counter">🌱 Total Wins: 0</h3>
+    <ul id="winList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
